@@ -12,6 +12,4 @@
 - OOP — Student and StudentManager classes
 - Input validation with exception handling
 
-## Task 2 — Coming Soon
-## Task 3 — Coming Soon
-## Task 4 — Coming Soon
+
